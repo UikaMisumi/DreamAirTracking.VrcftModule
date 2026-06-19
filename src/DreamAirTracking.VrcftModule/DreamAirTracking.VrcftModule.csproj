@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <AssemblyName>DreamAirTracking.VrcftModule</AssemblyName>
+    <RootNamespace>VRCFaceTracking</RootNamespace>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\.external\VRCFaceTracking-5.2.3.0\VRCFaceTracking.Core\VRCFaceTracking.Core.csproj" Private="false" />
+  </ItemGroup>
+
+</Project>
+
